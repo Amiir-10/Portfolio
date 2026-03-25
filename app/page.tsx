@@ -4,10 +4,12 @@ import { Skills } from '@/components/sections/Skills'
 import { Projects } from '@/components/sections/Projects'
 import { Contact } from '@/components/sections/Contact'
 import { Footer } from '@/components/layout/Footer'
+import { StarField } from '@/components/ui/StarField'
 
 export default function Home() {
   return (
-    <main>
+    <main className="relative">
+      <StarField />
       <Hero />
       <About />
       <Skills />

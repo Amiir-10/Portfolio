@@ -1,11 +1,11 @@
 import type { Metadata } from 'next'
 import { GeistSans } from 'geist/font/sans'
 import { GeistMono } from 'geist/font/mono'
+import { ThemeProvider } from 'next-themes'
 import { LenisProvider } from '@/components/shared/LenisProvider'
 import { CustomCursor } from '@/components/shared/CustomCursor'
 import { Navbar } from '@/components/layout/Navbar'
 import './globals.css'
-
 
 export const metadata: Metadata = {
   title: 'Amir — Computer Engineer & Creative Developer',
@@ -24,12 +24,14 @@ export default function RootLayout({
   children: React.ReactNode
 }>) {
   return (
-    <html lang="en" className={`${GeistSans.variable} ${GeistMono.variable}`}>
+    <html lang="en" className={`${GeistSans.variable} ${GeistMono.variable}`} suppressHydrationWarning>
       <body>
-        <LenisProvider />
-        <CustomCursor />
-        <Navbar />
-        {children}
+        <ThemeProvider attribute="class" defaultTheme="dark" enableSystem={false}>
+          <LenisProvider />
+          <CustomCursor />
+          <Navbar />
+          {children}
+        </ThemeProvider>
       </body>
     </html>
   )

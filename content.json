@@ -15,8 +15,9 @@
       "From full-stack web applications to cinematic scroll animations, I love crafting interfaces that feel as good as they look. When I'm not coding, I'm exploring new design tools, experimenting with 3D, or sketching ideas on paper."
     ],
     "stats": [
-      { "label": "Years Coding", "value": "3+" },
-      { "label": "University", "value": "GUC & GIU Berlin" }
+      { "label": "Years Coding", "value": "3+", "number": 3 },
+      { "label": "Technologies", "value": "14+", "number": 14 },
+      { "label": "Projects", "value": "5+", "number": 5 }
     ]
   },
   "skills": {

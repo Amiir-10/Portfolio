@@ -37,12 +37,12 @@ export function Hero() {
         >
           {content.meta.name}
           <br />
-          <span className="text-white/20">&mdash; builds things</span>
+          <span className="text-[var(--text-tertiary)]">&mdash; builds things</span>
         </motion.h1>
 
         <motion.p
           {...fadeUp(0.4)}
-          className="text-base text-white/45 leading-relaxed mb-10 max-w-md mx-auto"
+          className="text-base text-[var(--text-secondary)] leading-relaxed mb-10 max-w-md mx-auto"
         >
           {content.meta.title}
         </motion.p>
@@ -58,7 +58,7 @@ export function Hero() {
             href={`https://wa.me/${content.meta.whatsapp}`}
             target="_blank"
             rel="noopener noreferrer"
-            className="px-8 py-3 bg-transparent text-white/60 text-sm border border-white/15 rounded-md hover:border-white/30 hover:text-white/80 transition-all duration-200"
+            className="px-8 py-3 bg-transparent text-[var(--text-secondary)] text-sm border border-[var(--border-hover)] rounded-md hover:border-[var(--accent-border)] hover:text-[var(--text-primary)] transition-all duration-200"
           >
             Get in touch
           </a>
@@ -74,13 +74,13 @@ export function Hero() {
         <motion.div
           animate={{ y: [0, 6, 0] }}
           transition={{ duration: 2, repeat: Infinity, ease: 'easeInOut' }}
-          className="w-5 h-8 border border-white/15 rounded-full flex items-start justify-center pt-1.5"
+          className="w-5 h-8 border border-[var(--border-hover)] rounded-full flex items-start justify-center pt-1.5"
         >
-          <div className="w-1 h-1.5 bg-white/30 rounded-full" />
+          <div className="w-1 h-1.5 bg-[var(--text-tertiary)] rounded-full" />
         </motion.div>
       </motion.div>
 
-      <span className="absolute bottom-8 right-6 font-mono text-[10px] text-white/15 tracking-widest">
+      <span className="absolute bottom-8 right-6 font-mono text-[10px] text-[var(--text-tertiary)] tracking-widest">
         01 / HERO
       </span>
     </section>
