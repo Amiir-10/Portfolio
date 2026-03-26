@@ -3,6 +3,7 @@
 import { useState, useEffect } from 'react'
 import { motion, AnimatePresence } from 'motion/react'
 import { cn } from '@/lib/utils'
+import { ThemeToggle } from '@/components/ui/ThemeToggle'
 
 const links = [
   { label: 'About', href: '#about' },
@@ -34,7 +35,7 @@ export function Navbar() {
         transition={{ duration: 0.5, ease: [0.22, 1, 0.36, 1] }}
         className={cn(
           'fixed top-0 left-0 right-0 z-50 transition-all duration-300',
-          scrolled ? 'backdrop-blur-md bg-black/40 border-b border-white/5' : 'bg-transparent'
+          scrolled ? 'backdrop-blur-md bg-[var(--bg-primary)]/80 border-b border-[var(--border)]' : 'bg-transparent'
         )}
       >
         <div className="max-w-5xl mx-auto px-6 h-16 flex items-center justify-between">
@@ -45,11 +46,12 @@ export function Navbar() {
               <button
                 key={link.href}
                 onClick={() => handleNavClick(link.href)}
-                className="text-xs tracking-wider text-white/40 hover:text-white/80 transition-colors duration-200 font-mono uppercase"
+                className="text-xs tracking-wider text-[var(--text-tertiary)] hover:text-[var(--text-secondary)] transition-colors duration-200 font-mono uppercase"
               >
                 {link.label}
               </button>
             ))}
+            <ThemeToggle />
           </nav>
 
           <button
@@ -57,9 +59,9 @@ export function Navbar() {
             onClick={() => setMobileOpen(!mobileOpen)}
             aria-label="Toggle menu"
           >
-            <span className={cn('block w-5 h-px bg-white/60 transition-all duration-300', mobileOpen && 'rotate-45 translate-y-2')} />
-            <span className={cn('block w-5 h-px bg-white/60 transition-all duration-300', mobileOpen && 'opacity-0')} />
-            <span className={cn('block w-5 h-px bg-white/60 transition-all duration-300', mobileOpen && '-rotate-45 -translate-y-2')} />
+            <span className={cn('block w-5 h-px bg-[var(--text-secondary)] transition-all duration-300', mobileOpen && 'rotate-45 translate-y-2')} />
+            <span className={cn('block w-5 h-px bg-[var(--text-secondary)] transition-all duration-300', mobileOpen && 'opacity-0')} />
+            <span className={cn('block w-5 h-px bg-[var(--text-secondary)] transition-all duration-300', mobileOpen && '-rotate-45 -translate-y-2')} />
           </button>
         </div>
       </motion.header>
@@ -79,11 +81,18 @@ export function Navbar() {
                 animate={{ opacity: 1, y: 0 }}
                 transition={{ delay: i * 0.08 }}
                 onClick={() => handleNavClick(link.href)}
-                className="font-mono text-2xl text-white/70 hover:text-accent transition-colors"
+                className="font-mono text-2xl text-[var(--text-secondary)] hover:text-accent transition-colors"
               >
                 {link.label}
               </motion.button>
             ))}
+            <motion.div
+              initial={{ opacity: 0, y: 20 }}
+              animate={{ opacity: 1, y: 0 }}
+              transition={{ delay: links.length * 0.08 }}
+            >
+              <ThemeToggle />
+            </motion.div>
           </motion.div>
         )}
       </AnimatePresence>

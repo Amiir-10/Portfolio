@@ -4,15 +4,22 @@ import { Skills } from '@/components/sections/Skills'
 import { Projects } from '@/components/sections/Projects'
 import { Contact } from '@/components/sections/Contact'
 import { Footer } from '@/components/layout/Footer'
+import { StarField } from '@/components/ui/StarField'
 
 export default function Home() {
   return (
     <main>
-      <Hero />
+      <div className="relative overflow-visible">
+        <StarField style={{ height: 'calc(100% + 200px)' }} />
+        <Hero />
+      </div>
       <About />
       <Skills />
       <Projects />
-      <Contact />
+      <div className="relative">
+        <StarField />
+        <Contact />
+      </div>
       <Footer />
     </main>
   )

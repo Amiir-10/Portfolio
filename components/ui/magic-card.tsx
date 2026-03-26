@@ -6,6 +6,7 @@ import {
   useMotionTemplate,
   useMotionValue,
 } from "motion/react"
+import { useTheme } from "next-themes"
 import { cn } from "@/lib/utils"
 
 interface MagicCardProps {
@@ -22,11 +23,13 @@ export function MagicCard({
   children,
   className,
   gradientSize = 200,
-  gradientColor = "#262626",
+  gradientColor,
   gradientOpacity = 0.8,
   gradientFrom = "#9E7AFF",
   gradientTo = "#FE8BBB",
 }: MagicCardProps) {
+  const { resolvedTheme } = useTheme()
+  const resolvedGradientColor = gradientColor ?? (resolvedTheme === "dark" ? "#262626" : "#d9d9d9")
   const mouseX = useMotionValue(-gradientSize)
   const mouseY = useMotionValue(-gradientSize)
   const gradientSizeRef = useRef(gradientSize)
@@ -57,7 +60,7 @@ export function MagicCard({
   return (
     <motion.div
       className={cn(
-        "group relative isolate overflow-hidden rounded-[inherit] border border-white/[0.07]",
+        "group relative isolate overflow-hidden rounded-[inherit] border border-[var(--border)]",
         className
       )}
       onPointerMove={handlePointerMove}
@@ -80,7 +83,7 @@ export function MagicCard({
         style={{
           background: useMotionTemplate`
             radial-gradient(${gradientSize}px circle at ${mouseX}px ${mouseY}px,
-              ${gradientColor},
+              ${resolvedGradientColor},
               transparent 100%
             )
           `,

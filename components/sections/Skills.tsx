@@ -8,9 +8,9 @@ type SkillBadgeProps = { name: string; color: string }
 
 function SkillBadge({ name, color }: SkillBadgeProps) {
   return (
-    <div className="flex items-center gap-2 px-4 py-2 bg-white/[0.03] border border-white/[0.07] rounded-lg hover:border-accent/30 hover:bg-accent/5 transition-all duration-200">
+    <div className="flex items-center gap-2 px-4 py-2 bg-[var(--bg-secondary)] border border-[var(--border)] rounded-lg hover:border-accent/30 hover:bg-accent/5 transition-all duration-200">
       <div className="w-1.5 h-1.5 rounded-full flex-shrink-0" style={{ background: color }} />
-      <span className="text-white/60 text-xs font-medium whitespace-nowrap">{name}</span>
+      <span className="text-[var(--text-secondary)] text-xs font-medium whitespace-nowrap">{name}</span>
     </div>
   )
 }
@@ -25,7 +25,7 @@ export function Skills() {
       <p className="font-mono text-[11px] tracking-[0.15em] text-accent uppercase mb-2">
         03 &mdash; Skills
       </p>
-      <h2 className="text-3xl font-medium tracking-tight mb-10 text-white/90">
+      <h2 className="text-3xl font-medium tracking-tight mb-10 text-[var(--text-primary)]">
         Tech Stack
       </h2>
 
@@ -46,12 +46,12 @@ export function Skills() {
         {content.skills.categories.map((cat: { label: string; items: string[] }) => (
           <div
             key={cat.label}
-            className="p-5 bg-white/[0.02] border border-white/[0.06] rounded-xl hover:border-accent/25 transition-colors duration-300 group"
+            className="p-5 bg-[var(--bg-secondary)] border border-[var(--border)] rounded-xl hover:border-accent/25 transition-colors duration-300 group"
           >
             <p className="font-mono text-[10px] tracking-[0.14em] text-accent uppercase mb-3 group-hover:text-accent/80 transition-colors">
               {cat.label}
             </p>
-            <p className="text-white/50 text-xs leading-relaxed">
+            <p className="text-[var(--text-secondary)] text-xs leading-relaxed">
               {cat.items.join(' \u00B7 ')}
             </p>
           </div>

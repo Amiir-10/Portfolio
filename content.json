@@ -15,8 +15,9 @@
       "From full-stack web applications to cinematic scroll animations, I love crafting interfaces that feel as good as they look. When I'm not coding, I'm exploring new design tools, experimenting with 3D, or sketching ideas on paper."
     ],
     "stats": [
-      { "label": "Years Coding", "value": "3+" },
-      { "label": "University", "value": "GUC & GIU Berlin" }
+      { "label": "Years Coding", "value": "3+", "number": 3 },
+      { "label": "Technologies", "value": "14+", "number": 14 },
+      { "label": "Projects", "value": "5+", "number": 5 }
     ]
   },
   "skills": {
@@ -82,6 +83,28 @@
       "image": "",
       "url": "https://github.com/Amiir-10/PMS",
       "featured": false
+    },
+    {
+      "title": "Portfolio V2",
+      "description": "An interactive developer portfolio featuring a morphing WebGL particle system, GSAP scroll animations, magnetic cursor, and dark/light mode.",
+      "tags": [
+        "Next.js",
+        "TypeScript",
+        "React Three Fiber",
+        "GSAP",
+        "Tailwind CSS"
+      ],
+      "image": "",
+      "url": "https://portfolio-v2-two-black-59.vercel.app/",
+      "featured": true
+    },
+    {
+      "title": "FaceID",
+      "description": "A real-time face recognition system with live multi-face detection, confidence scoring, interactive registration, and persistent database.",
+      "tags": ["Python", "OpenCV", "dlib", "NumPy"],
+      "image": "",
+      "url": "https://github.com/Amiir-10/face-recognition-demo",
+      "featured": true
     }
   ]
 }
