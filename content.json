@@ -83,6 +83,28 @@
       "image": "",
       "url": "https://github.com/Amiir-10/PMS",
       "featured": false
+    },
+    {
+      "title": "Portfolio V2",
+      "description": "An interactive developer portfolio featuring a morphing WebGL particle system, GSAP scroll animations, magnetic cursor, and dark/light mode.",
+      "tags": [
+        "Next.js",
+        "TypeScript",
+        "React Three Fiber",
+        "GSAP",
+        "Tailwind CSS"
+      ],
+      "image": "",
+      "url": "https://portfolio-v2-two-black-59.vercel.app/",
+      "featured": true
+    },
+    {
+      "title": "FaceID",
+      "description": "A real-time face recognition system with live multi-face detection, confidence scoring, interactive registration, and persistent database.",
+      "tags": ["Python", "OpenCV", "dlib", "NumPy"],
+      "image": "",
+      "url": "https://github.com/Amiir-10/face-recognition-demo",
+      "featured": true
     }
   ]
 }

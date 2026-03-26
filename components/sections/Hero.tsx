@@ -12,7 +12,7 @@ const fadeUp = (delay = 0) => ({
 
 export function Hero() {
   return (
-    <section id="home" className="relative min-h-screen flex flex-col items-center justify-center overflow-hidden bg-[var(--bg-primary)]">
+    <section id="home" className="relative min-h-screen flex flex-col items-center justify-center overflow-hidden">
       <Spotlight className="-top-40 left-0 md:left-60 md:-top-20" fill="#6c63ff" />
 
       <div

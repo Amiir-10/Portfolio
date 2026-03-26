@@ -1,5 +1,7 @@
 'use client'
 
+import type { CSSProperties } from 'react'
+
 const STAR_COUNT = 42
 
 const stars = Array.from({ length: STAR_COUNT }, (_, i) => {
@@ -15,10 +17,16 @@ const stars = Array.from({ length: STAR_COUNT }, (_, i) => {
   }
 })
 
-export function StarField() {
+interface StarFieldProps {
+  className?: string
+  style?: CSSProperties
+}
+
+export function StarField({ className, style }: StarFieldProps) {
   return (
     <div
-      className="pointer-events-none fixed inset-0 z-[1] hidden dark:block"
+      className={`pointer-events-none absolute inset-0 z-[2] hidden dark:block ${className ?? ''}`}
+      style={style}
       aria-hidden="true"
     >
       {stars.map((star) => (
